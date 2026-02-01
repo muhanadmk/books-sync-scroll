@@ -1,0 +1,12 @@
+<div
+  #scrollContainer
+  class="h-full overflow-y-auto border-2 border-gray-200 rounded-lg shadow-inner bg-gray-50"
+  (scroll)="onScroll($event)"
+>
+  <pdf-viewer
+    [src]="src()"
+    [render-text]="true"
+    [original-size]="false"
+    style="width: 100%; display: block;"
+  ></pdf-viewer>
+</div>
